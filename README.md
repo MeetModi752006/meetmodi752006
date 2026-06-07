@@ -30,6 +30,7 @@ I am a BCA Graduate and an aspiring Python & Django Developer who enjoys buildin
 ### Tools
 
 * VS Code
+* Sublime
 * PyCharm
 * Git
 * Postman
@@ -70,8 +71,8 @@ An e-commerce website developed using HTML, CSS, and PHP, featuring product list
 
 ## Connect With Me
 
-* GitHub: https://www.linkedin.com/in/meet-heruwala-1444493bb/
-* LinkedIn: https://github.com/MeetModi752006
+* GitHub: https://github.com/MeetModi752006
+* LinkedIn: https://www.linkedin.com/in/meet-heruwala-1444493bb/
 
 ---
 
